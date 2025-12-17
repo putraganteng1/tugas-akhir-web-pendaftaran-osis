@@ -107,6 +107,7 @@ const Navbar = () => {
         <div className="navbar-links">
           <Link to="/home">HOME</Link>
           <Link to="/pendaftaran">PENDAFTARAN</Link>
+          <Link to="/data-user">DATA</Link>
           <Link to="/about">ABOUT</Link>
           <Link to="/contact">CONTACT</Link>
           
